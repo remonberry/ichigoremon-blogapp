@@ -68,3 +68,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
+
+gem "gon", "~> 8.0"
+gem "letter_opener"
+gem "letter_opener_web", "~> 3.0"

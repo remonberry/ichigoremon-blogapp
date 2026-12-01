@@ -72,3 +72,5 @@ end
 gem "gon", "~> 8.0"
 gem "letter_opener"
 gem "letter_opener_web", "~> 3.0"
+gem "sidekiq", "8.1.5"
+gem "json", "< 3"

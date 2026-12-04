@@ -1,0 +1,3 @@
+web: bundle exec rails server
+worker: bundle exec sidekiq -C config/sidekiq.yml
+redis: /home/linuxbrew/.linuxbrew/opt/redis/bin/redis-server /home/linuxbrew/.linuxbrew/etc/redis.conf
